@@ -1,0 +1,51 @@
+body {
+    margin: 0; /* Tar bort standardmarginaler från webbläsaren */
+    font-family: Arial; /* Anger standardsnitt för sidan */
+}
+
+/* --- NAVIGATIONSBAR --- */
+nav {
+    background-color: #eee; /* Ljus bakgrundsfärg */
+    padding: 10px; /* Inre avstånd runt innehållet */
+    border: 1px solid red; /* Röd kantlinje som i exemplet */
+}
+
+nav ul {
+    display: flex; /* Lägger menyvalen i rad */
+    gap: 20px; /* Avstånd mellan menyvalen */
+    list-style: none; /* Tar bort punkter från listan */
+    padding: 0; /* Tar bort intern padding */
+    margin: 0; /* Tar bort extern margin */
+}
+
+nav a {
+    text-decoration: none; /* Tar bort understrykning */
+    color: black; /* Textfärg */
+}
+
+/* --- HERO-SEKTION --- */
+.hero {
+    height: 100vh; /* 100% av skärmhöjden */
+    display: flex; /* Aktiverar centrering med flexbox */
+    justify-content: center; /* Centrera horisontellt */
+    align-items: center; /* Centrera vertikalt */
+    border: 1px solid red; /* Röd ram runt sektionen */
+    font-size: 40px; /* Stor text */
+}
+
+/* --- SEKTIONER (ABOUT, KNOWLEDGE) --- */
+.box {
+    height: 300px; /* Bestämmer sektionens höjd */
+    border: 1px solid red; /* Röd ram runt sektionen */
+    margin: 10px; /* Avstånd mellan sektionerna */
+    display: flex; /* Flex för centrering */
+    justify-content: center; /* Centrera horisontellt */
+    align-items: center; /* Centrera vertikalt */
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center; /* Centrerar texten */
+    border: 1px solid red; /* Röd ram runt footern */
+    padding: 10px; /* Inre avstånd */
+}
